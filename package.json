@@ -82,7 +82,7 @@
   "name": "tanstack_start_ts",
   "overrides": {
     "cross-spawn": "7.1.2",
-    "rolldown": "1.2.1",
+    
     "shell-quote": ">=1.11.0"
   },
   "private": true,
