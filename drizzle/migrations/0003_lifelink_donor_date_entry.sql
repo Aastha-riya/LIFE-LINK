@@ -1,0 +1,1 @@
+GRANT INSERT (last_donation_date) ON public.donors TO authenticated;
